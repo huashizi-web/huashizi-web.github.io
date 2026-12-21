@@ -4035,3 +4035,181 @@ pre .coffeescript .title {
   font-size: 13px;
   opacity: 0.65;
 }
+.trm-tag-wall {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.trm-tag-wall .trm-tag-pill {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+  box-sizing: border-box;
+  height: 30px;
+  padding: 0 11px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.trm-tag-wall .trm-tag-pill i {
+  font-size: 9px;
+  opacity: 0.6;
+}
+.trm-tag-wall .trm-tag-pill:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+}
+.trm-tag-wall .trm-tag-pill:nth-child(6n + 1) {
+  color: #3b6ef0;
+  background: #f0f5ff;
+  border-color: #c3d8ff;
+}
+.trm-tag-wall .trm-tag-pill:nth-child(6n + 2) {
+  color: #14956a;
+  background: #eefbf4;
+  border-color: #b6ead2;
+}
+.trm-tag-wall .trm-tag-pill:nth-child(6n + 3) {
+  color: #cf7f10;
+  background: #fef8eb;
+  border-color: #f7dfae;
+}
+.trm-tag-wall .trm-tag-pill:nth-child(6n + 4) {
+  color: #7a5ce0;
+  background: #f6f3ff;
+  border-color: #d6c9fb;
+}
+.trm-tag-wall .trm-tag-pill:nth-child(6n + 5) {
+  color: #d9455f;
+  background: #fff5f7;
+  border-color: #fbc5cf;
+}
+.trm-tag-wall .trm-tag-pill:nth-child(6n) {
+  color: #0d9aa8;
+  background: #f0fdfe;
+  border-color: #b3e9ee;
+}
+.trm-tag-wall .trm-tag-pill:last-child:nth-child(odd) {
+  grid-column: span 2;
+}
+:root.dark .trm-tag-wall .trm-tag-pill:nth-child(6n + 1) {
+  color: #8fb6ff;
+  background: rgba(59, 110, 240, 0.14);
+  border-color: rgba(59, 110, 240, 0.4);
+}
+:root.dark .trm-tag-wall .trm-tag-pill:nth-child(6n + 2) {
+  color: #5fd7a4;
+  background: rgba(20, 149, 106, 0.14);
+  border-color: rgba(20, 149, 106, 0.42);
+}
+:root.dark .trm-tag-wall .trm-tag-pill:nth-child(6n + 3) {
+  color: #f0b95a;
+  background: rgba(207, 127, 16, 0.14);
+  border-color: rgba(207, 127, 16, 0.42);
+}
+:root.dark .trm-tag-wall .trm-tag-pill:nth-child(6n + 4) {
+  color: #b39bff;
+  background: rgba(122, 92, 224, 0.16);
+  border-color: rgba(122, 92, 224, 0.45);
+}
+:root.dark .trm-tag-wall .trm-tag-pill:nth-child(6n + 5) {
+  color: #ff90a5;
+  background: rgba(217, 69, 95, 0.14);
+  border-color: rgba(217, 69, 95, 0.42);
+}
+:root.dark .trm-tag-wall .trm-tag-pill:nth-child(6n) {
+  color: #57d3de;
+  background: rgba(13, 154, 168, 0.14);
+  border-color: rgba(13, 154, 168, 0.42);
+}
+.trm-about-media {
+  display: block;
+  margin: 18px 0 0;
+  text-align: center;
+}
+.trm-about-media img {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+.trm-about-media figcaption {
+  margin-top: 8px;
+  font-size: 13px;
+  opacity: 0.65;
+}
+.trm-mail-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  text-decoration: none;
+  background: #fdf1ec;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.trm-mail-card .trm-mail-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #fbddd0;
+  color: #3f2110;
+  font-size: 16px;
+  line-height: 1;
+}
+.trm-mail-card .trm-mail-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  text-align: left;
+}
+.trm-mail-card .trm-mail-title {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #3c3c3e;
+}
+.trm-mail-card .trm-mail-addr {
+  margin-top: 3px;
+  font-size: 13px;
+  line-height: 1.3;
+  color: #8b8b8f;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.trm-mail-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+:root.dark .trm-mail-card {
+  background: rgba(253, 241, 236, 0.08);
+}
+:root.dark .trm-mail-card .trm-mail-icon {
+  background: rgba(251, 221, 208, 0.16);
+  color: #f3d3c2;
+}
+:root.dark .trm-mail-card .trm-mail-title {
+  color: #e8e8ea;
+}
+:root.dark .trm-mail-card .trm-mail-addr {
+  color: #a0a0a4;
+}
