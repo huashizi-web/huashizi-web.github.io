@@ -191,7 +191,7 @@
   </url>
   
   <url>
-    <loc>http://www.huashizi.com/2024/01/10/english-grade2-book1-lesson15/</loc>
+    <loc>http://www.huashizi.com/2024/01/09/english-grade2-book1-lesson14/</loc>
     
     <lastmod>2026-11-10</lastmod>
     
@@ -200,7 +200,7 @@
   </url>
   
   <url>
-    <loc>http://www.huashizi.com/2024/01/09/english-grade2-book1-lesson14/</loc>
+    <loc>http://www.huashizi.com/2024/01/10/english-grade2-book1-lesson15/</loc>
     
     <lastmod>2026-11-10</lastmod>
     
@@ -227,15 +227,6 @@
   </url>
   
   <url>
-    <loc>http://www.huashizi.com/2023/12/28/english-grade2-book1-lesson11/</loc>
-    
-    <lastmod>2026-11-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.huashizi.com/2023/12/18/english-grade2-book1-lesson01/</loc>
     
     <lastmod>2026-11-10</lastmod>
@@ -246,6 +237,15 @@
   
   <url>
     <loc>http://www.huashizi.com/2023/12/28/english-grade2-book1-lesson10/</loc>
+    
+    <lastmod>2026-11-10</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.huashizi.com/2023/12/28/english-grade2-book1-lesson11/</loc>
     
     <lastmod>2026-11-10</lastmod>
     
@@ -272,7 +272,7 @@
   </url>
   
   <url>
-    <loc>http://www.huashizi.com/about/</loc>
+    <loc>http://www.huashizi.com/404.html</loc>
     
     <lastmod>2026-10-19</lastmod>
     
@@ -281,7 +281,7 @@
   </url>
   
   <url>
-    <loc>http://www.huashizi.com/404.html</loc>
+    <loc>http://www.huashizi.com/about/</loc>
     
     <lastmod>2026-10-19</lastmod>
     
@@ -308,6 +308,15 @@
   </url>
   
   <url>
+    <loc>http://www.huashizi.com/gallery/</loc>
+    
+    <lastmod>2026-10-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.huashizi.com/gallery/wallpaper.html</loc>
     
     <lastmod>2026-10-19</lastmod>
@@ -318,15 +327,6 @@
   
   <url>
     <loc>http://www.huashizi.com/tags/</loc>
-    
-    <lastmod>2026-10-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.huashizi.com/gallery/</loc>
     
     <lastmod>2026-10-19</lastmod>
     
